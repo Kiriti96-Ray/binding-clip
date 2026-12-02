@@ -1,0 +1,137 @@
+{
+  "mode": "global",
+  "parameters": 1026689,
+  "device": "mps",
+  "torch": "2.13.0",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "seed": 42,
+  "epochs": 12,
+  "batch_size": 48,
+  "learning_rate": 0.0007,
+  "localization_weight": 0.0,
+  "train_scenes": 5616,
+  "selected_epoch": 10,
+  "wall_minutes": 0.6966427458333783,
+  "valA": {
+    "color_swap": 0.7551311288483467,
+    "color_swap_ci": {
+      "accuracy": 0.7551311288483467,
+      "ci95": [
+        0.740124222834039,
+        0.7694961752017903
+      ],
+      "comparisons": 3508,
+      "scenes": 929
+    },
+    "color_swap_cross_shape": {
+      "accuracy": 0.8721742704480066,
+      "ci95": [
+        0.8571986969018176,
+        0.8876564178096904
+      ],
+      "comparisons": 2433,
+      "scenes": 870
+    },
+    "spatial_flip": 0.5025655644241733,
+    "spatial_flip_ci": {
+      "accuracy": 0.5025655644241733,
+      "ci95": [
+        0.4841627571497147,
+        0.52178153304469
+      ],
+      "comparisons": 3508,
+      "scenes": 929
+    },
+    "spatial_flip_cross_shape": {
+      "accuracy": 0.508425811755035,
+      "ci95": [
+        0.4866409040639658,
+        0.5314847752994265
+      ],
+      "comparisons": 2433,
+      "scenes": 870
+    },
+    "joint": 0.39481185860889395,
+    "joint_ci": {
+      "accuracy": 0.39481185860889395,
+      "ci95": [
+        0.3759959510687331,
+        0.4113627790087305
+      ],
+      "comparisons": 3508,
+      "scenes": 929
+    },
+    "joint_cross_shape": {
+      "accuracy": 0.43937525688450474,
+      "ci95": [
+        0.41819553002631094,
+        0.4623285069094318
+      ],
+      "comparisons": 2433,
+      "scenes": 870
+    },
+    "comparisons": 3508,
+    "scenes": 929
+  },
+  "valB": {
+    "color_swap": 0.25643130815544607,
+    "color_swap_ci": {
+      "accuracy": 0.25643130815544607,
+      "ci95": [
+        0.2429110868377284,
+        0.27063397896644864
+      ],
+      "comparisons": 3654,
+      "scenes": 955
+    },
+    "color_swap_cross_shape": {
+      "accuracy": 0.14143028365960847,
+      "ci95": [
+        0.12529340826376908,
+        0.15651909142461604
+      ],
+      "comparisons": 2503,
+      "scenes": 897
+    },
+    "spatial_flip": 0.49808429118773945,
+    "spatial_flip_ci": {
+      "accuracy": 0.49808429118773945,
+      "ci95": [
+        0.47881047871540877,
+        0.517506670779764
+      ],
+      "comparisons": 3654,
+      "scenes": 955
+    },
+    "spatial_flip_cross_shape": {
+      "accuracy": 0.4974031162604874,
+      "ci95": [
+        0.47490622179456693,
+        0.5191410563121089
+      ],
+      "comparisons": 2503,
+      "scenes": 897
+    },
+    "joint": 0.1349206349206349,
+    "joint_ci": {
+      "accuracy": 0.1349206349206349,
+      "ci95": [
+        0.1229537286752615,
+        0.14698557430593356
+      ],
+      "comparisons": 3654,
+      "scenes": 955
+    },
+    "joint_cross_shape": {
+      "accuracy": 0.06192568917299241,
+      "ci95": [
+        0.051730484377023093,
+        0.07191424249681604
+      ],
+      "comparisons": 2503,
+      "scenes": 897
+    },
+    "comparisons": 3654,
+    "scenes": 955
+  }
+}

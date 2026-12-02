@@ -1,0 +1,30 @@
+{
+  "training_seed": 42,
+  "official_zip": "https://dl.fbaipublicfiles.com/clevr/CLEVR_CoGenT_v1.0.zip",
+  "comparison_seed_source": "CLEVR image_index",
+  "subsets": {
+    "trainA": {
+      "archive_offset": 0,
+      "downloaded_images": 6000,
+      "usable_scenes": 5616
+    },
+    "valA": {
+      "archive_offset": 0,
+      "downloaded_images": 1000,
+      "usable_scenes": 929,
+      "comparisons": 3508
+    },
+    "valB": {
+      "archive_offset": 0,
+      "downloaded_images": 1000,
+      "usable_scenes": 955,
+      "comparisons": 3654
+    },
+    "valB-offset1000": {
+      "archive_offset": 1000,
+      "downloaded_images": 1000,
+      "usable_scenes": 940,
+      "comparisons": 3550
+    }
+  }
+}

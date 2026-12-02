@@ -1,0 +1,142 @@
+{
+  "mode": "factorized",
+  "parameters": 977451,
+  "device": "mps",
+  "torch": "2.13.0",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "seed": 42,
+  "epochs": 12,
+  "batch_size": 48,
+  "learning_rate": 0.0007,
+  "localization_weight": 0.35,
+  "attribute_weight": 1.0,
+  "train_scenes": 5616,
+  "selected_epoch": 11,
+  "wall_minutes": 0.930877191668454,
+  "valA": {
+    "color_swap": 0.9264538198403649,
+    "color_swap_ci": {
+      "accuracy": 0.9264538198403649,
+      "ci95": [
+        0.9152387669096108,
+        0.9370709870831878
+      ],
+      "comparisons": 3508,
+      "scenes": 929
+    },
+    "color_swap_cross_shape": {
+      "accuracy": 0.9227291409782162,
+      "ci95": [
+        0.9092380360104241,
+        0.9352236199211384
+      ],
+      "comparisons": 2433,
+      "scenes": 870
+    },
+    "spatial_flip": 0.9287343215507412,
+    "spatial_flip_ci": {
+      "accuracy": 0.9287343215507412,
+      "ci95": [
+        0.9164257391213327,
+        0.939794174926862
+      ],
+      "comparisons": 3508,
+      "scenes": 929
+    },
+    "spatial_flip_cross_shape": {
+      "accuracy": 0.9260172626387176,
+      "ci95": [
+        0.9127703593136236,
+        0.9382222864193527
+      ],
+      "comparisons": 2433,
+      "scenes": 870
+    },
+    "joint": 0.8879703534777651,
+    "joint_ci": {
+      "accuracy": 0.8879703534777651,
+      "ci95": [
+        0.8742191045576772,
+        0.9013776626594959
+      ],
+      "comparisons": 3508,
+      "scenes": 929
+    },
+    "joint_cross_shape": {
+      "accuracy": 0.8672420879572544,
+      "ci95": [
+        0.848854770781552,
+        0.8835742345673522
+      ],
+      "comparisons": 2433,
+      "scenes": 870
+    },
+    "point_error": 0.11924527585506439,
+    "point_accuracy_at_0.12": 0.803734302520752,
+    "comparisons": 3508,
+    "scenes": 929
+  },
+  "valB": {
+    "color_swap": 0.8784893267651889,
+    "color_swap_ci": {
+      "accuracy": 0.8784893267651889,
+      "ci95": [
+        0.8650613748654069,
+        0.8919037188080433
+      ],
+      "comparisons": 3654,
+      "scenes": 955
+    },
+    "color_swap_cross_shape": {
+      "accuracy": 0.8529764282860567,
+      "ci95": [
+        0.8355805292513931,
+        0.8708969029001168
+      ],
+      "comparisons": 2503,
+      "scenes": 897
+    },
+    "spatial_flip": 0.939792008757526,
+    "spatial_flip_ci": {
+      "accuracy": 0.939792008757526,
+      "ci95": [
+        0.9295869307462286,
+        0.9500034246575342
+      ],
+      "comparisons": 3654,
+      "scenes": 955
+    },
+    "spatial_flip_cross_shape": {
+      "accuracy": 0.9424690371554135,
+      "ci95": [
+        0.9307843231190007,
+        0.9534417665977976
+      ],
+      "comparisons": 2503,
+      "scenes": 897
+    },
+    "joint": 0.8623426382047071,
+    "joint_ci": {
+      "accuracy": 0.8623426382047071,
+      "ci95": [
+        0.8469451693760429,
+        0.8774459191665084
+      ],
+      "comparisons": 3654,
+      "scenes": 955
+    },
+    "joint_cross_shape": {
+      "accuracy": 0.8294047143427886,
+      "ci95": [
+        0.8105517403840689,
+        0.8479928415302628
+      ],
+      "comparisons": 2503,
+      "scenes": 897
+    },
+    "point_error": 0.10633891075849533,
+    "point_accuracy_at_0.12": 0.8166393041610718,
+    "comparisons": 3654,
+    "scenes": 955
+  }
+}

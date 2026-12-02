@@ -1,0 +1,44 @@
+[
+  {
+    "caption": "a purple cylinder left of a brown cube",
+    "score": 16.773767471313477,
+    "phrase_centers_xy": [
+      [
+        0.5833333134651184,
+        0.5833333134651184
+      ],
+      [
+        0.4166666567325592,
+        0.4166666567325592
+      ]
+    ]
+  },
+  {
+    "caption": "a brown cylinder right of a purple cube",
+    "score": 6.810521602630615,
+    "phrase_centers_xy": [
+      [
+        0.4166666567325592,
+        0.4166666567325592
+      ],
+      [
+        0.5833333134651184,
+        0.5833333134651184
+      ]
+    ]
+  },
+  {
+    "caption": "a brown cylinder left of a purple cube",
+    "score": 5.632336139678955,
+    "phrase_centers_xy": [
+      [
+        0.4166666567325592,
+        0.4166666567325592
+      ],
+      [
+        0.5833333134651184,
+        0.5833333134651184
+      ]
+    ]
+  }
+]

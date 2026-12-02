@@ -1,0 +1,158 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.6819685697555542,
+    "valA": {
+      "color_swap": 0.7682440136830102,
+      "spatial_flip": 0.50769669327252,
+      "joint": 0.3933865450399088,
+      "point_error": 0.10510560125112534,
+      "point_accuracy_at_0.12": 0.8283922672271729,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1.465406060218811,
+    "valA": {
+      "color_swap": 0.7776510832383124,
+      "spatial_flip": 0.5042759407069556,
+      "joint": 0.39538198403648805,
+      "point_error": 0.09956563264131546,
+      "point_accuracy_at_0.12": 0.8513398170471191,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 3,
+    "train_loss": 1.433611512184143,
+    "valA": {
+      "color_swap": 0.7833523375142531,
+      "spatial_flip": 0.49344355758266817,
+      "joint": 0.3831242873432155,
+      "point_error": 0.09484747052192688,
+      "point_accuracy_at_0.12": 0.8671607971191406,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 4,
+    "train_loss": 1.4276806116104126,
+    "valA": {
+      "color_swap": 0.7907639680729761,
+      "spatial_flip": 0.49144811858608894,
+      "joint": 0.38540478905359177,
+      "point_error": 0.09152233600616455,
+      "point_accuracy_at_0.12": 0.8777080774307251,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 5,
+    "train_loss": 1.4097490310668945,
+    "valA": {
+      "color_swap": 0.8033067274800456,
+      "spatial_flip": 0.4951539338654504,
+      "joint": 0.39652223489167615,
+      "point_error": 0.08769126981496811,
+      "point_accuracy_at_0.12": 0.892673909664154,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 6,
+    "train_loss": 1.3949228525161743,
+    "valA": {
+      "color_swap": 0.790193842645382,
+      "spatial_flip": 0.4945838084378563,
+      "joint": 0.39139110604332955,
+      "point_error": 0.08644424378871918,
+      "point_accuracy_at_0.12": 0.8995153903961182,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 7,
+    "train_loss": 1.385709524154663,
+    "valA": {
+      "color_swap": 0.80672748004561,
+      "spatial_flip": 0.49002280501710377,
+      "joint": 0.3990877993158495,
+      "point_error": 0.0815160870552063,
+      "point_accuracy_at_0.12": 0.9198973774909973,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 8,
+    "train_loss": 1.3744851350784302,
+    "valA": {
+      "color_swap": 0.8161345496009123,
+      "spatial_flip": 0.4923033067274801,
+      "joint": 0.40450399087799316,
+      "point_error": 0.08149807155132294,
+      "point_accuracy_at_0.12": 0.9179019331932068,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 9,
+    "train_loss": 1.3632255792617798,
+    "valA": {
+      "color_swap": 0.8266818700114025,
+      "spatial_flip": 0.49486887115165334,
+      "joint": 0.41020524515393386,
+      "point_error": 0.07856550067663193,
+      "point_accuracy_at_0.12": 0.9277365803718567,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 10,
+    "train_loss": 1.345400094985962,
+    "valA": {
+      "color_swap": 0.8266818700114025,
+      "spatial_flip": 0.4866020524515393,
+      "joint": 0.40820980615735464,
+      "point_error": 0.07790961861610413,
+      "point_accuracy_at_0.12": 0.9322975873947144,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 11,
+    "train_loss": 1.3363031148910522,
+    "valA": {
+      "color_swap": 0.8246864310148233,
+      "spatial_flip": 0.48945267958950966,
+      "joint": 0.40450399087799316,
+      "point_error": 0.07754386216402054,
+      "point_accuracy_at_0.12": 0.9357183575630188,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  },
+  {
+    "epoch": 12,
+    "train_loss": 1.3305779695510864,
+    "valA": {
+      "color_swap": 0.8318129988597491,
+      "spatial_flip": 0.48517673888255414,
+      "joint": 0.41163055872291904,
+      "point_error": 0.07641690224409103,
+      "point_accuracy_at_0.12": 0.936858594417572,
+      "comparisons": 3508,
+      "scenes": 929
+    }
+  }
+]
